@@ -1,0 +1,13 @@
+{
+    "display_name": "Mid-Reply Lorebook Trigger",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "generate_interceptor": "MidReplyTrigger_interceptor",
+    "author": "Ahummeling",
+    "version": "1.0.0-rc.1",
+    "homePage": "https://github.com/Ahummeling/st-lorebook-mid-reply-trigger",
+    "auto_update": true
+}
